@@ -1,0 +1,7 @@
+C:\Users\Roymer\Documents\Programas\Taller_Practico\bin\Debug\Taller_Practico.exe.config
+C:\Users\Roymer\Documents\Programas\Taller_Practico\bin\Debug\Taller_Practico.exe
+C:\Users\Roymer\Documents\Programas\Taller_Practico\bin\Debug\Taller_Practico.pdb
+C:\Users\Roymer\Documents\Programas\Taller_Practico\obj\Debug\Taller_Practico.csproj.AssemblyReference.cache
+C:\Users\Roymer\Documents\Programas\Taller_Practico\obj\Debug\Taller_Practico.csproj.CoreCompileInputs.cache
+C:\Users\Roymer\Documents\Programas\Taller_Practico\obj\Debug\Taller_Practico.exe
+C:\Users\Roymer\Documents\Programas\Taller_Practico\obj\Debug\Taller_Practico.pdb
